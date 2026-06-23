@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Racer</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #9ad6ff, #1f4a7a 75%);
+      color: #102734;
+      font-family: system-ui, sans-serif;
+    }
+    .container {
+      width: 100%;
+      max-width: 760px;
+      padding: 2rem;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      color: #f6f6ff;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+    }
+    p {
+      margin: 0 auto 1.75rem;
+      max-width: 680px;
+      line-height: 1.7;
+      color: #e7f0ff;
+    }
+    .photo {
+      display: inline-block;
+      padding: 1rem;
+      background: rgba(255,255,255,0.11);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+    }
+    .photo svg {
+      display: block;
+      width: 460px;
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bike with Racer</h1>
+    <p>This page shows a simple illustrated racer riding a bicycle. The inline SVG creates the bike, wheels, and rider in a minimal illustrative style.</p>
+    <div class="photo">
+      <svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" aria-label="Bike racer illustration">
+        <defs>
+          <linearGradient id="wheel-gradient" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#cbd9ff" />
+            <stop offset="100%" stop-color="#6a81b2" />
+          </linearGradient>
+          <linearGradient id="frame-gradient" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0%" stop-color="#ffb961" />
+            <stop offset="100%" stop-color="#f16839" />
+          </linearGradient>
+          <radialGradient id="helmet-gradient" cx="0.5" cy="0.3" r="0.6">
+            <stop offset="0%" stop-color="#fafafa" />
+            <stop offset="100%" stop-color="#d4d4d4" />
+          </radialGradient>
+        </defs>
+        <rect width="520" height="340" rx="30" fill="rgba(255,255,255,0.08)" />
+        <circle cx="120" cy="240" r="72" fill="url(#wheel-gradient)" opacity="0.95" />
+        <circle cx="120" cy="240" r="64" fill="none" stroke="#1b2b48" stroke-width="12" />
+        <circle cx="120" cy="240" r="5" fill="#1b2b48" />
+        <circle cx="400" cy="246" r="72" fill="url(#wheel-gradient)" opacity="0.95" />
+        <circle cx="400" cy="246" r="64" fill="none" stroke="#1b2b48" stroke-width="12" />
+        <circle cx="400" cy="246" r="5" fill="#1b2b48" />
+        <g stroke="#1b2b48" stroke-width="14" stroke-linecap="round" fill="none">
+          <path d="M120 240 L210 175 L280 180 L360 232" />
+          <path d="M210 175 L260 132" />
+          <path d="M260 132 L285 145" />
+          <path d="M210 175 L205 228" />
+          <path d="M205 228 L250 223" />
+        </g>
+        <path d="M255 141 C268 129 295 126 308 136 C319 145 320 164 308 168 C292 173 280 154 255 141 Z" fill="#ffc77d" />
+        <path d="M270 142 C272 132 278 126 286 123 C297 119 312 121 320 129 C323 133 325 140 325 146 C324 151 320 157 314 159 C304 163 292 156 285 149 C280 144 274 142 270 142 Z" fill="url(#helmet-gradient)" />
+        <path d="M292 154 C295 147 297 141 304 139 C310 137 318 140 319 147 C320 154 316 166 309 168 C304 170 296 159 292 154 Z" fill="#2b3a58" />
+        <path d="M240 150 C232 148 226 141 224 133 C221 123 226 114 235 111 C242 109 251 111 255 118" fill="#ffd4ab" />
+        <path d="M240 150 C235 138 235 128 242 121 C250 114 260 112 267 118" stroke="#1b2b48" stroke-width="9" fill="none" stroke-linecap="round" />
+        <path d="M210 168 C188 154 176 144 162 148 C150 151 138 168 145 190 C152 210 168 230 190 235" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M160 206 C183 212 206 198 222 180" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M340 180 C330 165 315 154 300 150" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M275 165 C285 174 293 184 302 194" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M334 190 C330 178 322 167 310 162" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M150 190 C160 204 178 216 201 213" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M149 192 C138 206 140 220 154 229" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M260 165 C248 170 233 173 226 190" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M285 200 C290 182 290 165 282 149" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M308 188 C325 205 328 225 316 241" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M125 223 L90 190" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <circle cx="180" cy="145" r="8" fill="#ffd4ab" />
+        <path d="M170 142 C174 151 182 152 188 149" stroke="#1b2b48" stroke-width="8" fill="none" stroke-linecap="round" />
+        <path d="M220 240 C218 250 210 256 201 255 C191 254 184 247 181 238" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M290 235 C295 246 305 250 316 247 C327 244 334 234 334 222" stroke="#1b2b48" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M136 182 C150 176 170 168 187 168" stroke="#ffb961" stroke-width="13" fill="none" stroke-linecap="round" />
+        <path d="M202 170 C222 160 240 150 266 148" stroke="#ffb961" stroke-width="13" fill="none" stroke-linecap="round" />
+        <path d="M316 150 C329 152 352 158 370 172" stroke="#ffb961" stroke-width="13" fill="none" stroke-linecap="round" />
+        <path d="M360 175 C345 184 330 190 310 192" stroke="#ffb961" stroke-width="13" fill="none" stroke-linecap="round" />
+        <path d="M220 174 L243 166" stroke="#ffb961" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M204 156 L235 143" stroke="#ffb961" stroke-width="12" fill="none" stroke-linecap="round" />
+        <path d="M232 128 L250 120" stroke="#1b2b48" stroke-width="10" fill="none" stroke-linecap="round" />
+        <circle cx="205" cy="148" r="10" fill="#ffd4ab" />
+        <path d="M310 136 C296 134 288 126 289 112" stroke="#1b2b48" stroke-width="10" fill="none" stroke-linecap="round" />
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
